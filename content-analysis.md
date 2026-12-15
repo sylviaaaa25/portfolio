@@ -34,7 +34,7 @@ As of December 14, 2026:
 
 Post 3 generated six comments and one qualifying conversation within its first day. Although Post 1 received more impressions, it generated fewer comments.
 
-This comparison highlights why I look beyond impressions when evaluating content performance. Comments and meaningful conversations provide additional insight into how people engage with my content.
+This comparison shows why impressions alone don't tell the full story. I also look at comments and meaningful conversations to understand how people engage with my content.
 
 Since the posts were published at different times, I would compare future posts over the same reporting period to better understand their performance.
 

@@ -6,7 +6,7 @@ As of December 8, 2026
 
 I began tracking my professional outreach through MissionXP, a customer relationship management (CRM) platform.
 
-My October 23 report recorded 100 contacts who had reached Outreach, 37 who had reached Connected and 20 who had reached Info Interview. My November 6 report recorded 100, 20 and 0 in those same stages.
+My October 23 report recorded 100 contacts who had reached Outreach, 37 who had reached Connected and 20 who had reached Informational Interview. My November 6 report recorded 100, 20 and 0 in those same stages.
 
 These reports represent separate snapshots rather than cumulative totals.
 
@@ -24,7 +24,7 @@ On December 8, I personalized my outreach using details from professional profil
 
 My December 8 CRM snapshot included 99 contacts who had reached Outreach, with 32 reaching Connected, resulting in a 32.3% connection rate.
 
-Although the reviewed CRM records showed no contacts at the Info Interview stage or beyond, my separate call log documented 17 completed informational interviews.
+Although the reviewed CRM records showed no contacts at the Informational Interview stage or beyond, my separate call log documented 17 completed informational interviews.
 
 The two scheduled guest speaker interviews were not included in the completed interview count.
 
@@ -32,13 +32,11 @@ The two scheduled guest speaker interviews were not included in the completed in
 
 My focus is to follow up with professionals who respond, keep contact records updated and improve the accuracy of my reporting.
 
-I also plan to review my complete outreach records to measure progress toward the program's 500-contact goal.
+I also plan to review my complete outreach records to better understand my overall progress and identify areas for improvement.
 
-### Outreach Performance History
+## Outreach Performance History
 
 Reporting period: October 23 – December 8, 2026.
-
-The table below shows separate CRM snapshots rather than cumulative outreach totals.
 
 | Reporting Date (2026) | Reached Outreach | Reached Connected | Reached Informational Interview |
 | --- | ---: | ---: | ---: |
@@ -46,7 +44,7 @@ The table below shows separate CRM snapshots rather than cumulative outreach tot
 | November 6 | 100 | 20 | 0 |
 | December 8, 11:38 a.m. PT | 99 | 32 | 0 |
 
-Each reached-stage count includes contacts at that stage and all later stages. These figures represent individual reporting snapshots, not cumulative outreach totals.
+Each reached-stage count includes contacts at that stage and all later stages. The figures reflect separate reporting snapshots rather than cumulative outreach totals.
 
 ## December 8 Funnel Calculations
 
@@ -54,7 +52,7 @@ Each reached-stage count includes contacts at that stage and all later stages. T
 | --- | --- | ---: |
 | Reached Outreach | 67 + 32 + 0 + 0 + 0 | 99 |
 | Reached Connected | 32 + 0 + 0 + 0 | 32 |
-| Reached Info Interview | 0 + 0 + 0 | 0 |
+| Reached Informational Interview | 0 + 0 + 0 | 0 |
 | Reached Thanked | 0 + 0 | 0 |
 | Connection rate | 32 / 99 | 32.3% |
 | Conversation rate | 0 / 32 | 0% |

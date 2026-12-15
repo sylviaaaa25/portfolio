@@ -13,7 +13,7 @@ I'm interested in how businesses operate, how they can improve, and how data and
 As of December 8, 2026:
 
 - Completed 17 informational interviews, recorded in my call log.
-- Contacted 99 professionals within the visible MissionXP records.
+- Recorded 99 contacts who had reached the Outreach stage in MissionXP.
 - Established connections with 32 of those contacts.
 - Recorded a 32.3% connection rate within that group.
 - Sent and logged 15 personalized introductory messages on December 8.
@@ -26,7 +26,7 @@ I track completed interviews in a separate call log. The MissionXP figures refle
 
 ### CCC Pipeline Tools
 
-Developed and tested two Python scripts to identify overdue follow-ups, calculate outreach metrics and determine follow-up dates.
+Developed and tested two Python scripts to identify overdue follow-ups, calculate outreach metrics and suggest follow-up dates.
 
 Integrated a public holiday API and tested how the follow-up tool handled errors and connection timeouts.
 
@@ -75,4 +75,4 @@ My earlier analysis of four LinkedIn posts recorded 1,660 impressions, 22 reacti
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/sylviaanguiano) 
 
-Last updated: December 14, 2026.
+Last updated: December 15, 2026.
