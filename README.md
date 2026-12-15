@@ -10,17 +10,18 @@ I'm interested in how businesses operate, how they can improve, and how data and
 
 ## My results
 
-As of December 8, 2026:
+As of December 15, 2026:
 
-- Completed 17 informational interviews, recorded in my call log.
-- Recorded 99 contacts who had reached the Outreach stage in MissionXP.
-- Established connections with 32 of those contacts.
-- Recorded a 32.3% connection rate within that group.
-- Sent and logged 15 personalized introductory messages on December 8.
+- Completed 18 informational interviews, recorded in my call log.
+- Recorded 500 network contacts and 500 logged touches in MissionXP.
+- Recorded 96 contacts who had reached the Outreach stage within the visible pipeline records.
+- Established connections with 22 of those contacts, resulting in a 22.9% connection rate.
+- Completed 15 personalized first touches on December 15.
 
-I track completed interviews in a separate call log. The MissionXP figures reflect the records visible at the time of reporting, not my cumulative outreach activity.
+I track completed interviews in a separate call log. The pipeline figures reflect the records visible at the time of reporting, while dashboard totals are reported separately.
 
 [View My Outreach Performance Analysis](./numbers-story.md)
+
 
 ## What I built
 
