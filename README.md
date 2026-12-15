@@ -2,39 +2,77 @@
 
 **Pre-Apprentice, Creating Coding Careers | Digital Marketing Strategy & Analytics**
 
-## About Me
+## Who I am
 
-I am a U.S. Navy veteran and Business Administration graduate from San Diego State University. I am pursuing a career in digital marketing with a focus on strategy, analytics and how technology supports business decisions.
+I'm a U.S. Navy veteran and a recent Business Administration graduate from San Diego State University. My background is in operations and administration, and I'm currently expanding my skills in digital marketing and analytics through a pre-apprenticeship at Creating Coding Careers.
 
-## My Work
+I'm interested in how businesses operate, how they can improve, and how data and technology can support those improvements.
 
-### Digital Marketing & Content Analysis
+## My results
 
-- LinkedIn content creation and performance analysis.
-- Digital marketing campaign planning and audience research.
+As of December 8, 2026:
 
-**Selected LinkedIn Content**
+- Completed 17 informational interviews, recorded in my call log.
+- Contacted 99 professionals within the visible MissionXP records.
+- Established connections with 32 of those contacts.
+- Recorded a 32.3% connection rate within that group.
+- Sent and logged 15 personalized introductory messages on December 8.
 
-- [From Military Service to Digital Marketing](https://lnkd.in/p/dnmmwUpw)
-- [Personal Branding: Attention vs. Connection](https://lnkd.in/p/g5nC_t66)
-- [Building Meaningful Professional Relationships](https://lnkd.in/p/gnFTGazq)
-- [Exploring Python and GitHub for Business](https://lnkd.in/p/ggw7eiCr)
+I track completed interviews in a separate call log. The MissionXP figures reflect the records visible at the time of reporting, not my cumulative outreach activity.
 
-**Content Performance**
+[View My Outreach Performance Analysis](./numbers-story.md)
 
-My military-to-digital-marketing post reached 31,614 impressions, 132 reactions, 28 comments and one repost as of December 11, 2026.
-
+## What I built
 
 ### CCC Pipeline Tools
 
-Python-based tools for outreach tracking, pipeline analysis and follow-up management.
+Developed and tested two Python scripts to identify overdue follow-ups, calculate outreach metrics and determine follow-up dates.
+
+Integrated a public holiday API and tested how the follow-up tool handled errors and connection timeouts.
 
 [View GitHub Project](https://github.com/sylviaaaa25/ccc-pipeline-tools)
 
 ### CRM Workflow Automation
 
-Created a draft GoHighLevel workflow to support guest speaker follow-up reminders.
+Designed a draft GoHighLevel workflow to simplify guest speaker follow-ups. The workflow waits five days after a pipeline stage change, checks the speaker's status and assignment, and creates a reminder task when the conditions are met.
 
-## Resume
+The workflow accounts for weekends when scheduling tasks. All outreach messages are reviewed and sent manually.
+
+**Estimated time savings:** Approximately 3 minutes per qualifying guest speaker, based on my experience completing these tasks manually.
+
+## How I work
+
+I created a playbook to document how I research professionals, personalize outreach, manage follow-ups and track my results.
+
+[View My Outreach Playbook](./playbook.md)
+
+## What I wrote
+
+### Digital Marketing & Content Analysis
+
+I write about my career transition, professional networking and what I'm learning about technology and business. I also track how my content performs to better understand what resonates with my audience.
+
+**Selected LinkedIn Content**
+
+- [An Unconventional Career Path](https://lnkd.in/p/dnmmwUpw)
+- [Attention vs. Connection](https://lnkd.in/p/g5nC_t66)
+- [The Unwritten Rules of Networking](https://lnkd.in/p/gnFTGazq)
+- [Exploring Python and GitHub for Business](https://lnkd.in/p/ggw7eiCr)
+
+**Content Performance**
+
+As of December 14, 2026, my post *An Unconventional Career Path* received 31,690 impressions, 132 reactions, 28 comments and one repost.
+
+My earlier analysis of four LinkedIn posts recorded 1,660 impressions, 22 reactions, 9 comments and 8 profile views in early December 2026.
+
+[View My Content Performance Analysis](./content-analysis.md)
+
+## My resume
 
 [View My Resume (PDF)](https://drive.google.com/file/d/1Ge9PbofPdjN48czWmaMfB_uita3TldCE/view?usp=sharing)
+
+## How to reach me
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/sylviaanguiano) 
+
+Last updated: December 14, 2026.
